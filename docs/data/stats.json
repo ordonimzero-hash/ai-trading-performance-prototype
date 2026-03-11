@@ -1,0 +1,22 @@
+{
+  "starting_balance": 10000,
+  "current_balance": 11845.32,
+  "monthly_return_pct": 6.9,
+  "win_rate_pct": 63.4,
+  "total_trades": 142,
+  "open_trades": 4,
+  "closed_trades": 138,
+  "equity_curve": [
+    { "date": "2025-01-01", "balance": 10000 },
+    { "date": "2025-01-08", "balance": 10180 },
+    { "date": "2025-01-15", "balance": 10320 },
+    { "date": "2025-01-22", "balance": 10270 },
+    { "date": "2025-02-01", "balance": 10590 },
+    { "date": "2025-02-10", "balance": 10740 },
+    { "date": "2025-02-18", "balance": 10920 },
+    { "date": "2025-03-01", "balance": 11110 },
+    { "date": "2025-03-10", "balance": 11360 },
+    { "date": "2025-03-20", "balance": 11680 },
+    { "date": "2025-03-28", "balance": 11845.32 }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "T-2401",
+    "symbol": "XAUUSD",
+    "side": "BUY",
+    "entry": 2352.4,
+    "sl": 2344.8,
+    "tp": 2366.9,
+    "status": "CLOSED",
+    "result": "TP hit",
+    "pnl": 145.2,
+    "time": "2025-03-28T09:10:00Z"
+  },
+  {
+    "id": "T-2402",
+    "symbol": "BTCUSDT",
+    "side": "SELL",
+    "entry": 68420,
+    "sl": 68950,
+    "tp": 67380,
+    "status": "CLOSED",
+    "result": "Manual close",
+    "pnl": 88.4,
+    "time": "2025-03-28T07:45:00Z"
+  },
+  {
+    "id": "T-2403",
+    "symbol": "EURUSD",
+    "side": "BUY",
+    "entry": 1.0831,
+    "sl": 1.0809,
+    "tp": 1.0872,
+    "status": "CLOSED",
+    "result": "SL hit",
+    "pnl": -52.7,
+    "time": "2025-03-27T14:22:00Z"
+  },
+  {
+    "id": "T-2404",
+    "symbol": "XAUUSD",
+    "side": "SELL",
+    "entry": 2360.1,
+    "sl": 2368.2,
+    "tp": 2348.5,
+    "status": "OPEN",
+    "result": "-",
+    "pnl": 0,
+    "time": "2025-03-28T11:25:00Z"
+  },
+  {
+    "id": "T-2405",
+    "symbol": "BTCUSDT",
+    "side": "BUY",
+    "entry": 67680,
+    "sl": 67020,
+    "tp": 68980,
+    "status": "OPEN",
+    "result": "-",
+    "pnl": 0,
+    "time": "2025-03-28T12:05:00Z"
+  },
+  {
+    "id": "T-2406",
+    "symbol": "EURUSD",
+    "side": "SELL",
+    "entry": 1.0846,
+    "sl": 1.0871,
+    "tp": 1.0808,
+    "status": "CLOSED",
+    "result": "TP hit",
+    "pnl": 64.3,
+    "time": "2025-03-26T10:00:00Z"
+  }
+]

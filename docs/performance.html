@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Signal Prototype | Performance</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="Logo" />
+        <span>AI Signal Prototype</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="performance.html" class="active">AI Performance</a>
+        <a href="trade-feed.html">Trade Feed</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>AI Performance Dashboard</h1>
+    <p class="muted">Realtime look, static JSON data source (prototype mode).</p>
+
+    <section class="cards-grid" id="summaryCards"></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Equity Curve</h2>
+      </div>
+      <canvas id="equityChart" height="110"></canvas>
+    </section>
+
+    <section class="grid-2">
+      <article class="panel">
+        <div class="panel-header">
+          <h2>Open Positions</h2>
+        </div>
+        <div id="openPositions"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <h2>Recent Trades</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="recentTradesTable">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Symbol</th>
+                <th>Side</th>
+                <th>Status</th>
+                <th>Result</th>
+                <th>PnL</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> AI Signal Prototype. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/performance.js"></script>
+</body>
+</html>
